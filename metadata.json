@@ -1,0 +1,9 @@
+{
+  "name": "SYNC-Citizen",
+  "description": "A platform for citizens to report civic issues, track their status, and contribute to community improvement using descriptions, geolocation, and media.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
